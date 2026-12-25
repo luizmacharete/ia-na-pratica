@@ -1,0 +1,14 @@
+# Segredos
+.env
+.env.*
+!.env.exemplo
+*token*.json
+client_secret*.json
+credenciais/
+
+# Ambientes e temporários
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
